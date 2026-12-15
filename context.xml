@@ -4,7 +4,7 @@
     <repository>human-os-gem-vault</repository>
     <origin>git@github.com:jameshood118/human-os-gem-vault.git</origin>
     <local_path>/home/jameshood118/projects/human-os-gem-vault</local_path>
-    <head_commit branch="feat/add-updates">e847148</head_commit>
+    <head_commit branch="main">c0e2143</head_commit>
     <runtime_stack>TypeScript / React / Vite / Playwright / Markdown Vault (GPL-3.0)</runtime_stack>
     <governance_ref>S.A.F.E.H.O.O.D. v4.9.5 / WCAG 2.2 AA</governance_ref>
     <current_status>CLEAN_PUSHED_2026_12_12</current_status>
@@ -35,8 +35,8 @@
 
   <git_internals captured_at="2026-12-12T12:50:00-05:00">
     <origin>git@github.com:jameshood118/human-os-gem-vault.git</origin>
-    <active_branch>feat/add-updates</active_branch>
-    <head_commit short="e847148">e847148</head_commit>
+    <active_branch>main</active_branch>
+    <head_commit short="c0e2143">c0e2143</head_commit>
     <working_tree_dirty>false</working_tree_dirty>
     <branches>
       <branch>feat/add-updates</branch>
@@ -69,6 +69,22 @@
       <criterion id="AC-1">feat/add-updates merged cleanly into main on origin.</criterion>
     </acceptance_criteria>
   </active_task_stub>
+
+  <known_drift_ledger status="DOCUMENTED_DEFERRED" last_audited="2026-12-15T12:58:00-05:00">
+    <summary>Explicitly cataloged legacy instruction, schema, and workspace drift inside human-os-gem-vault so downstream sessions treat older prompt files as historical snapshots rather than active runtime ground truth.</summary>
+    <drift_item id="DRIFT-001" area="vault/personas/clockwork-necronomicon/">
+      <details>instruction.md (v3.0, referencing Rita.jpg and ue_/jg_ only) diverges from gem_instructions.md (v3.3, referencing Sentinel.png, ShieldMaiden.png, SovereignObserver.png, and cd*); V1-V5 specs are duplicated between lore_omnibus.md and modules/v1-prime.md..v5-sentinel.md; V6-V9 markdown modules are unbuilt relative to human_os_manifest.json v13.0.0.</details>
+    </drift_item>
+    <drift_item id="DRIFT-002" area="vault/personas/">
+      <details>safehood/instruction.md, system-manifest.md (v1.0), and older persona prompt directories (fulcrum, green-dragon-alchemist, sovereign-pilot, the-makers, time-fractured-joker, wrdlnkdn-architect, wwhd) reflect pre-v5.4.0 / pre-v13.0.0 authoring snapshots and require targeted reconciliation during SH-VAULT-2026.</details>
+    </drift_item>
+    <drift_item id="DRIFT-003" area="vault/context/bio/">
+      <details>Contains pre-ETL data dumps (Captains_Log_Final.xml, Node118_Archive.xml, Node118_Substack_Import.csv, Shares.csv, captains_log.json), standalone scripts (logscrubber.py, resume_maker_swiss.py, sharesxport.py), and antigravity.deb superseded by saiph-core and human-os-etl.</details>
+    </drift_item>
+    <drift_item id="DRIFT-004" area="repository_root_and_git_refs">
+      <details>Legacy root venv/ directory (unstandardized vs. uv .venv/), 18 historical local feature branches, and 3 superseded stashes (stash@{0}..stash@{2}) remain from early version-control experiments.</details>
+    </drift_item>
+  </known_drift_ledger>
 
   <backlog>
     <item id="BL-001" priority="LOW">Add V6-V9 Clockwork Necronomicon module markdown files to match human_os_manifest.json v13.0.0.</item>
