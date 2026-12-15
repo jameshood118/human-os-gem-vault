@@ -1,0 +1,1417 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-15T17:27:53Z",
+  "total_indexed_assets": 141,
+  "assets": [
+    {
+      "id": "ATLAS-6B7349B3359C",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769458595046.png",
+      "relative_path": "assets/source-panels/1769458595046.png",
+      "size_bytes": 1790529,
+      "sha256": "6b7349b3359cef44406a57436c6600b6b014c54d02a8779912c647d1509b20b8",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-85A7FE0F6ADF",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769458862178.png",
+      "relative_path": "assets/source-panels/1769458862178.png",
+      "size_bytes": 1838481,
+      "sha256": "85a7fe0f6adf1499b3de4604b1460aa6918e32def90b6dc599d2d488ce73898b",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-AA4F25CD28C8",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769458944106.png",
+      "relative_path": "assets/source-panels/1769458944106.png",
+      "size_bytes": 1835178,
+      "sha256": "aa4f25cd28c86799c632f0133bfbdaf60c65565c100552bc495ebe2862ac99c3",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-C4C6580FCE76",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769463486667.png",
+      "relative_path": "assets/source-panels/1769463486667.png",
+      "size_bytes": 1951001,
+      "sha256": "c4c6580fce7679b86f6919ac62d9fc044c3ef3e7d75459d587f7a66c9b4e2fc6",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-D0728875FD71",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769470223137.png",
+      "relative_path": "assets/source-panels/1769470223137.png",
+      "size_bytes": 1916959,
+      "sha256": "d0728875fd719421ec682d09635090389ee7cbddf03ef1b8dbd39344b0e0ff46",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-62508DFD90E7",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769473312000.png",
+      "relative_path": "assets/source-panels/1769473312000.png",
+      "size_bytes": 7336698,
+      "sha256": "62508dfd90e761114aa305741a9adf628a87ffc5afbec4645dd05e2443ac0494",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-C597BAEB082E",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769516408831.png",
+      "relative_path": "assets/source-panels/1769516408831.png",
+      "size_bytes": 1944288,
+      "sha256": "c597baeb082e808e04ef07f146548140b5467c0ac0324a4f4f6abf4e6705b527",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-9BEA44FE4D89",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769517130047.png",
+      "relative_path": "assets/source-panels/1769517130047.png",
+      "size_bytes": 1806050,
+      "sha256": "9bea44fe4d89f9b9c759dd8a0e281289c3495a3aea2a50b3e23903ffc32cf8b7",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-07A0F2A6AB96",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769520730261.png",
+      "relative_path": "assets/source-panels/1769520730261.png",
+      "size_bytes": 1633370,
+      "sha256": "07a0f2a6ab9669fcb04560cd7f79030f60f6385835d39b092d3feb596656a9b4",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-90F17781AA0A",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769521874734.png",
+      "relative_path": "assets/source-panels/1769521874734.png",
+      "size_bytes": 6850798,
+      "sha256": "90f17781aa0a880ec650035a4da5d789c202ca1a3b322e9d5dc7399198ed52f6",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-554C18B2D72D",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769565019076.png",
+      "relative_path": "assets/source-panels/1769565019076.png",
+      "size_bytes": 6373486,
+      "sha256": "554c18b2d72d54e0799f8e8d7cb1f9e93b5ebf705c31da532dc0184ffb6d9dea",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-13583483AF5C",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769582998361.png",
+      "relative_path": "assets/source-panels/1769582998361.png",
+      "size_bytes": 1799165,
+      "sha256": "13583483af5c16046e19c163c10180f8bb14a889c40b71a7d1480f01c753c870",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-D0B27FE5F2F1",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769625816593.png",
+      "relative_path": "assets/source-panels/1769625816593.png",
+      "size_bytes": 1712432,
+      "sha256": "d0b27fe5f2f185fd1ae2b62846e9d26893b679e15f456d93496ba60eec76e241",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-9776DCD0A947",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769626326128.png",
+      "relative_path": "assets/source-panels/1769626326128.png",
+      "size_bytes": 1984535,
+      "sha256": "9776dcd0a947e5d3b697226b609f2a37e478153fe4a4ce6468f1f26127b67627",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-73E9C9ACE360",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769658948686.png",
+      "relative_path": "assets/source-panels/1769658948686.png",
+      "size_bytes": 6433881,
+      "sha256": "73e9c9ace36096f28fa356afb46639f38cca65b979ae06cf8d856fa6b7c6e4ef",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-2041883E7DC5",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769897370744.png",
+      "relative_path": "assets/source-panels/1769897370744.png",
+      "size_bytes": 2083817,
+      "sha256": "2041883e7dc5d3477710dd3ecfab6333a0298c2b63b888e029070ee5010c516a",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-9D24918052BE",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769904815808.png",
+      "relative_path": "assets/source-panels/1769904815808.png",
+      "size_bytes": 1613852,
+      "sha256": "9d24918052be4a4cf9298294e5ab9b22d93f7b893c795774a50c8fff75d53b20",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-B930155C2763",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1769955489440.png",
+      "relative_path": "assets/source-panels/1769955489440.png",
+      "size_bytes": 1934280,
+      "sha256": "b930155c2763ecf81a477367e7872deb7d968c0b6f17ca4112e3007666504943",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-DE98733EA286",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1770080078736.png",
+      "relative_path": "assets/source-panels/1770080078736.png",
+      "size_bytes": 7306114,
+      "sha256": "de98733ea286330013ecf43b3371df47e8d73cff71d1780f38268409d5eb1b08",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-5BD01E2B4DA5",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1770088534026.png",
+      "relative_path": "assets/source-panels/1770088534026.png",
+      "size_bytes": 1888560,
+      "sha256": "5bd01e2b4da53ecc6f177c698f818c5f0d0554067613d273fe68734b5d3e931c",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-76DCD090BB19",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1770160209027.png",
+      "relative_path": "assets/source-panels/1770160209027.png",
+      "size_bytes": 1912095,
+      "sha256": "76dcd090bb1965d65336f68a453e6057c448029cec9f6ab2f8ed222facf88649",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-947B1E993110",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1770731737558.png",
+      "relative_path": "assets/source-panels/1770731737558.png",
+      "size_bytes": 7736829,
+      "sha256": "947b1e9931103172d40e5dc7a5db4504ce4f2e5a2384b326ac949f62fe3bf2d7",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-7AF6DC677CFA",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1770752343922.png",
+      "relative_path": "assets/source-panels/1770752343922.png",
+      "size_bytes": 2123443,
+      "sha256": "7af6dc677cfa35a83df89e57e0d321bba66fbd9c424fa8f56b937df87adda3c9",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-8ACA5ADC9B98",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1778439476478.png",
+      "relative_path": "assets/source-panels/1778439476478.png",
+      "size_bytes": 1973707,
+      "sha256": "8aca5adc9b98e46bc4bfc7fe088ab179a4a5d243768af51a073c7c79c2db5e93",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-55B67FB0F5C8",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1778439605959.png",
+      "relative_path": "assets/source-panels/1778439605959.png",
+      "size_bytes": 2109530,
+      "sha256": "55b67fb0f5c8241aa0e92f4fb6fc2ab70f00683ffa334c1fb01a99ecb674b867",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-43ED65F66B55",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1778440102867.png",
+      "relative_path": "assets/source-panels/1778440102867.png",
+      "size_bytes": 2104218,
+      "sha256": "43ed65f66b55b48bb6d6d92d1dfe5f0b067335ef0c1b5b928ed6309403dfc337",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-F2D3E670980D",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1778440407145.png",
+      "relative_path": "assets/source-panels/1778440407145.png",
+      "size_bytes": 1898375,
+      "sha256": "f2d3e670980dff3583d747d90bdeb6a6f9d7873cf6ac3c8aa5b3fdd19cec637a",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-130DF81A3931",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1778440616144 (1).png",
+      "relative_path": "assets/source-panels/1778440616144 (1).png",
+      "size_bytes": 2285431,
+      "sha256": "130df81a3931b118ef3c31441009bc99c4412665ca281062eb8d9c9e7681ca03",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-130DF81A3931",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1778440616144.png",
+      "relative_path": "assets/source-panels/1778440616144.png",
+      "size_bytes": 2285431,
+      "sha256": "130df81a3931b118ef3c31441009bc99c4412665ca281062eb8d9c9e7681ca03",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-86F1B5D22E86",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "1778477786109.png",
+      "relative_path": "assets/source-panels/1778477786109.png",
+      "size_bytes": 2150990,
+      "sha256": "86f1b5d22e86aabb79076ed6542ab1d8ba8d06ee98987acdabf12ca3991b05d0",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-05BA1C488844",
+      "bucket": "source_panel",
+      "entity_prefix": "em",
+      "filename": "ShieldMaiden.png",
+      "relative_path": "assets/source-panels/ShieldMaiden.png",
+      "size_bytes": 2471250,
+      "sha256": "05ba1c48884401d40429b5c9c17da8264aa4f32c46ab52f0ea666682db92698d",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-9A32B8C0B94A",
+      "bucket": "source_panel",
+      "entity_prefix": "cd",
+      "filename": "StructuralSorcerer.png",
+      "relative_path": "assets/source-panels/StructuralSorcerer.png",
+      "size_bytes": 8583045,
+      "sha256": "9a32b8c0b94a928d275beac3440feab5ca664225d64494db56bdad5ec60c5bb9",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-A21590901772",
+      "bucket": "source_panel",
+      "entity_prefix": "unassigned",
+      "filename": "sort_assets.py",
+      "relative_path": "assets/source-panels/sort_assets.py",
+      "size_bytes": 2949,
+      "sha256": "a215909017723389e619ea316b95c244d19a190e8b5f4e3461139714a9cb747c",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-89667BF07586",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0000.png",
+      "relative_path": "assets/source-panels/ue_0000.png",
+      "size_bytes": 2337117,
+      "sha256": "89667bf075866a9245a8b64b1c43ac7545a052acc9ec4aa7910632869b4d2f2b",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-77FB3903BD88",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0001.png",
+      "relative_path": "assets/source-panels/ue_0001.png",
+      "size_bytes": 2430031,
+      "sha256": "77fb3903bd88e45c63f7e112e05055d86f9e50178bbca383ee764b684a95a910",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-053D4A8D791E",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_01217.png",
+      "relative_path": "assets/source-panels/ue_01217.png",
+      "size_bytes": 9581774,
+      "sha256": "053d4a8d791e348d781b1548baa9028e531a983b3a2f474a04529bcdc5b942af",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-6C87ABB39073",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0320.png",
+      "relative_path": "assets/source-panels/ue_0320.png",
+      "size_bytes": 9821647,
+      "sha256": "6c87abb3907302ef3ca9543ffaecd6118c91b239859e039e9849e8f2c9de5a45",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-A9052BCF1C67",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0321.png",
+      "relative_path": "assets/source-panels/ue_0321.png",
+      "size_bytes": 9573791,
+      "sha256": "a9052bcf1c670e40b388df4b364870e34efef13bccc27dcd52b1c21bbcb1cb2b",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-A63994668227",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0322.png",
+      "relative_path": "assets/source-panels/ue_0322.png",
+      "size_bytes": 9090553,
+      "sha256": "a639946682279947609b884b06cd0ba0898d2b112641695b3b4d41468fb7fe26",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-86C618868957",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0347.png",
+      "relative_path": "assets/source-panels/ue_0347.png",
+      "size_bytes": 9140267,
+      "sha256": "86c61886895752f4e1a293bc0a160cac9a880f2e859dd5cf0e30758ca8d47436",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-4E3F3B63DBE8",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0419.png",
+      "relative_path": "assets/source-panels/ue_0419.png",
+      "size_bytes": 2657463,
+      "sha256": "4e3f3b63dbe8d1ba0570c3e7bb9516432ae41a39cca4aa987deed0fc6fc3e802",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-78A627327F39",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0423.png",
+      "relative_path": "assets/source-panels/ue_0423.png",
+      "size_bytes": 2668406,
+      "sha256": "78a627327f399fccd983eed662d190842be235f3f3f09de4c13c9d09e635295b",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-1DFDD9264479",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0424.png",
+      "relative_path": "assets/source-panels/ue_0424.png",
+      "size_bytes": 9432572,
+      "sha256": "1dfdd9264479168f70f749686c6d887b4534b3de63f40fb46bff3de312f9391d",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-8ACCBFCF4458",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0462.png",
+      "relative_path": "assets/source-panels/ue_0462.png",
+      "size_bytes": 2751352,
+      "sha256": "8accbfcf445815ed88f4c30991157f980b298f709683a42d3601cc1b3aabdf19",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-06C68E11BE1C",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0500.png",
+      "relative_path": "assets/source-panels/ue_0500.png",
+      "size_bytes": 530370,
+      "sha256": "06c68e11be1c570209d48d6d9c54d4cef4c828f9701880fab324b8049ee89edb",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-DA25D333F8CB",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_051026.png",
+      "relative_path": "assets/source-panels/ue_051026.png",
+      "size_bytes": 8382732,
+      "sha256": "da25d333f8cbeccacf4f1eee1bdc293aeb738d60fbd0440f330221dd1f0ba3e7",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-445ED49D43A4",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_051126.png",
+      "relative_path": "assets/source-panels/ue_051126.png",
+      "size_bytes": 9582892,
+      "sha256": "445ed49d43a417e3a77e2fc8661f681498d6fd8bdd2f2fe6e369ba7c8c3aaa28",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-6D0B5CD248BD",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_051226.png",
+      "relative_path": "assets/source-panels/ue_051226.png",
+      "size_bytes": 2377321,
+      "sha256": "6d0b5cd248bda0a72bf595f029393493b8cd894db91b3a885820700953fcfe71",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-AD4F8D6C7279",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_05426.png",
+      "relative_path": "assets/source-panels/ue_05426.png",
+      "size_bytes": 2732159,
+      "sha256": "ad4f8d6c7279565b216d29744cb7ddfb3630c6c6b046e31a749791f68d594a69",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-C641505F042A",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_05526.png",
+      "relative_path": "assets/source-panels/ue_05526.png",
+      "size_bytes": 9497161,
+      "sha256": "c641505f042adb5e64a7774e51815b38c13221497add9ccef4dbd4151d041d2a",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-D366A03CB89F",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_05726.png",
+      "relative_path": "assets/source-panels/ue_05726.png",
+      "size_bytes": 2474162,
+      "sha256": "d366a03cb89f6ca35eb700a70005a7e3f6fd9e1876fdfb63c5468e1265ef7718",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-0D86B300525A",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_05826.png",
+      "relative_path": "assets/source-panels/ue_05826.png",
+      "size_bytes": 7966582,
+      "sha256": "0d86b300525a08d1122a7930c7829472c328700a019b8b4d3d5cc5b03473b260",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-140A781A2D1B",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0626.png",
+      "relative_path": "assets/source-panels/ue_0626.png",
+      "size_bytes": 2615303,
+      "sha256": "140a781a2d1b52d3037626a8aeef43fd37ea23085de8ba0faaee2adb7ecd29bd",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-639B016A6640",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_070226.png",
+      "relative_path": "assets/source-panels/ue_070226.png",
+      "size_bytes": 9141029,
+      "sha256": "639b016a6640e650d697545d7c9b795a96a6bf9c7381c7287bd3a1b254e89fe6",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-C1783C694CE6",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_070226b.png",
+      "relative_path": "assets/source-panels/ue_070226b.png",
+      "size_bytes": 9416578,
+      "sha256": "c1783c694ce6c95f686fe9644866d8844a8a1ee75d0b5d4780a57a2161a9c25e",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-540387A839D2",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_070326.png",
+      "relative_path": "assets/source-panels/ue_070326.png",
+      "size_bytes": 8879191,
+      "sha256": "540387a839d29f9d889c36ab975238444102b0781582f48dd4959441af087431",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-F5E2DA75189D",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_070426.png",
+      "relative_path": "assets/source-panels/ue_070426.png",
+      "size_bytes": 9180519,
+      "sha256": "f5e2da75189d967d52ce79d27ba6be47a17f042dc317105e0e6663e7c6fb5b07",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-49B03CFFE913",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_070526.png",
+      "relative_path": "assets/source-panels/ue_070526.png",
+      "size_bytes": 9073618,
+      "sha256": "49b03cffe91313a06f2ed3282ca4850a73829772b7eb43c6843a924e54052b13",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-7C89B61ADBF4",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_071426.png",
+      "relative_path": "assets/source-panels/ue_071426.png",
+      "size_bytes": 8928932,
+      "sha256": "7c89b61adbf4ed17f7e5e23b49396d2e091f5c956a01c5f93259c30625e68970",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-C12EB4B6924D",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_071427.png",
+      "relative_path": "assets/source-panels/ue_071427.png",
+      "size_bytes": 8806457,
+      "sha256": "c12eb4b6924dc69881f00eb58a50b442579e3c30fe34faeb6c8c7cf25d5eea78",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-7967C4AFFD4C",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_071428.png",
+      "relative_path": "assets/source-panels/ue_071428.png",
+      "size_bytes": 9027789,
+      "sha256": "7967c4affd4c78dba3d6498282a2bb30a8087ba119cb4922d444bef9bae86d5a",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-549FE146F227",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_071429.png",
+      "relative_path": "assets/source-panels/ue_071429.png",
+      "size_bytes": 9926191,
+      "sha256": "549fe146f227efe939f5469caa38a4c5495fc125fde9f9d51f62431c214caab3",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-E182FB833A49",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_071526.png",
+      "relative_path": "assets/source-panels/ue_071526.png",
+      "size_bytes": 2735999,
+      "sha256": "e182fb833a49972a9a4dd6ff6ff38087bef9d42ffbf237fad877626767d38296",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-A5D85E334E15",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_072726.png",
+      "relative_path": "assets/source-panels/ue_072726.png",
+      "size_bytes": 2582799,
+      "sha256": "a5d85e334e15b6f232054f3e13e3c03ee1f66345ff81c3688563b9c94281ae07",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-65F7E4602A8E",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_072726_alt.png",
+      "relative_path": "assets/source-panels/ue_072726_alt.png",
+      "size_bytes": 2617772,
+      "sha256": "65f7e4602a8ea0e5488f0f635f847dc59e0ab502e23bf2a00540c1bb898e5fcf",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-D9113E0751F1",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_072826.png",
+      "relative_path": "assets/source-panels/ue_072826.png",
+      "size_bytes": 9635962,
+      "sha256": "d9113e0751f127bb952578252fc8c733abf5f66fcea2456f3f955c6cdcd45380",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-64846B04A47D",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_072926.png",
+      "relative_path": "assets/source-panels/ue_072926.png",
+      "size_bytes": 9555626,
+      "sha256": "64846b04a47d757595f06b16ba668285db41134b2fce20dc9670b7209daab971",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-F1DE697B16DB",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_073026.png",
+      "relative_path": "assets/source-panels/ue_073026.png",
+      "size_bytes": 2601432,
+      "sha256": "f1de697b16db03f9fcb87f5516b77dec7fbd7ac72940b4819f2c38c258299bb8",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-6E05683133EA",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_073126.png",
+      "relative_path": "assets/source-panels/ue_073126.png",
+      "size_bytes": 8753862,
+      "sha256": "6e05683133ea2205779e6fb855311fdb45cce8c4156f447d6e7993796a048fd6",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-9E8F498D1F20",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0747.png",
+      "relative_path": "assets/source-panels/ue_0747.png",
+      "size_bytes": 9099639,
+      "sha256": "9e8f498d1f20a357cc87fe7f71d3d7925608eaaff278232a1128641e045e1a8b",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-34D45A7D6917",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0754.png",
+      "relative_path": "assets/source-panels/ue_0754.png",
+      "size_bytes": 2261626,
+      "sha256": "34d45a7d69179d7b9b47fed81288a89c1f125d011a8b732fa1cf1f3584c43061",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-22E0784E19FA",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_0757.png",
+      "relative_path": "assets/source-panels/ue_0757.png",
+      "size_bytes": 9461139,
+      "sha256": "22e0784e19fa1150f3aef4dd8698b6026757f4321f2f8e598a1eb296d2db1c14",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-5B0A361244B9",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_092726.jpg",
+      "relative_path": "assets/source-panels/ue_092726.jpg",
+      "size_bytes": 4488768,
+      "sha256": "5b0a361244b9bf2655fb25b27eb38cc50a263865432cc4ef7afcf354155036c6",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-5F3E63F85806",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1000.png",
+      "relative_path": "assets/source-panels/ue_1000.png",
+      "size_bytes": 2474790,
+      "sha256": "5f3e63f85806061709e46ad8be62f9ce5066df007a1f8976f627952529e0ffad",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-EBC38BD53071",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_10000.png",
+      "relative_path": "assets/source-panels/ue_10000.png",
+      "size_bytes": 1996132,
+      "sha256": "ebc38bd530717d267aaf618fbaf017fd133af15e49d447050a4b0abff490851d",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-425143E8CADB",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_10001.png",
+      "relative_path": "assets/source-panels/ue_10001.png",
+      "size_bytes": 9171277,
+      "sha256": "425143e8cadb11588f29e1ec26ba84e51117a56f6028bc9ccb96802ab06fb811",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-60BCA2607C13",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_11001.png",
+      "relative_path": "assets/source-panels/ue_11001.png",
+      "size_bytes": 2318052,
+      "sha256": "60bca2607c134d85dcb0efa3a029fb4f5f3e9ae992c4b9c72e02eee3e368a901",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-BEEBB8026C5C",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_11069.png",
+      "relative_path": "assets/source-panels/ue_11069.png",
+      "size_bytes": 9559524,
+      "sha256": "beebb8026c5c7c8237377d142e86f76753b4f80a82dddf8fe8b336d38b2fd957",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-A9FDACCB41C7",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_111926.jpg",
+      "relative_path": "assets/source-panels/ue_111926.jpg",
+      "size_bytes": 4044299,
+      "sha256": "a9fdaccb41c712517ffa108ce634dddd5b71ca19d41cb61e5562c2ddd93b6814",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-D1000545F29F",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1120.png",
+      "relative_path": "assets/source-panels/ue_1120.png",
+      "size_bytes": 9228993,
+      "sha256": "d1000545f29f5650876ea6a2d7e41f3b897ebfafec3cf0a73126b102d29ec4a1",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-1F3E50967831",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1121.png",
+      "relative_path": "assets/source-panels/ue_1121.png",
+      "size_bytes": 2472466,
+      "sha256": "1f3e5096783184cbb052eb73aed77d09d3f6d3934da729a728779501e298c9bf",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-AE15B4F9D8E6",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1123.png",
+      "relative_path": "assets/source-panels/ue_1123.png",
+      "size_bytes": 2562768,
+      "sha256": "ae15b4f9d8e6175ab1646e83d3c1837e83cfd841b1a81f533fdd9be1e76aa823",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-40215692B39C",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_112826.jpg",
+      "relative_path": "assets/source-panels/ue_112826.jpg",
+      "size_bytes": 3910778,
+      "sha256": "40215692b39c489441c2353ba56abce79c6faa94141ebaac728c283117d9de14",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-112FDF444302",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_120426.jpg",
+      "relative_path": "assets/source-panels/ue_120426.jpg",
+      "size_bytes": 4182849,
+      "sha256": "112fdf444302830d90eab11140aadc8a587e8afe177156560104e370a691d4a2",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-F4544382350B",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_120526.jpg",
+      "relative_path": "assets/source-panels/ue_120526.jpg",
+      "size_bytes": 4392122,
+      "sha256": "f4544382350b566357d72b6a093b1462d800ad008f0b31e04b52b4c9a70bef87",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-4B533568D9CE",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_121326.jpeg",
+      "relative_path": "assets/source-panels/ue_121326.jpeg",
+      "size_bytes": 3701452,
+      "sha256": "4b533568d9ced9a91052d61fc9d553ecb93ce4974538edca04dc937b6201beee",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-B7E5C3EDEA09",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1220.png",
+      "relative_path": "assets/source-panels/ue_1220.png",
+      "size_bytes": 9597805,
+      "sha256": "b7e5c3edea093d254c6ae1ca7c642cee478dd024046994e69d1ad6b083a8a12c",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-BF00AA9685DF",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1300.png",
+      "relative_path": "assets/source-panels/ue_1300.png",
+      "size_bytes": 2621671,
+      "sha256": "bf00aa9685df91326fe0c50768a263f2aed6097377f77095475f83d38df4d412",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-95573EECD44E",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1315.png",
+      "relative_path": "assets/source-panels/ue_1315.png",
+      "size_bytes": 1780957,
+      "sha256": "95573eecd44e64ec066581b9bcb0593636fc9777c63bb4a14db2ff3d13e94046",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-EAD919F9763D",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1320.png",
+      "relative_path": "assets/source-panels/ue_1320.png",
+      "size_bytes": 8719048,
+      "sha256": "ead919f9763dc09ff67c718420447e550ad135991a761d9a884d19056ec73c6b",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-F9F08C9EE35F",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1326.png",
+      "relative_path": "assets/source-panels/ue_1326.png",
+      "size_bytes": 8991183,
+      "sha256": "f9f08c9ee35ff88c9b3a20b75c73e5918f2d422056e4e1d488d2f4c9ea48f180",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-F0756DB62113",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1600.png",
+      "relative_path": "assets/source-panels/ue_1600.png",
+      "size_bytes": 2205224,
+      "sha256": "f0756db621135b0890c7e77891a7acfdf985639224ce704559b4273d80715738",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-5CE3A958E525",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1700.png",
+      "relative_path": "assets/source-panels/ue_1700.png",
+      "size_bytes": 9869302,
+      "sha256": "5ce3a958e5258e29fff74f953f1b2bf90834272302542dd03e7c5253cb38b07e",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-339564BE6C5A",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1716.png",
+      "relative_path": "assets/source-panels/ue_1716.png",
+      "size_bytes": 10493738,
+      "sha256": "339564be6c5aeae5ba4b7cd010c18ecfaa9e65eb82e27a732e5ce09f8b8f277b",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-3E286C8E435B",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1728.png",
+      "relative_path": "assets/source-panels/ue_1728.png",
+      "size_bytes": 10007195,
+      "sha256": "3e286c8e435b604fe52d53201742554f5433371b6347cfc9d13b974059b9d6f4",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-E5E44FF8FB72",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1800.png",
+      "relative_path": "assets/source-panels/ue_1800.png",
+      "size_bytes": 8527283,
+      "sha256": "e5e44ff8fb724cb584aa288edfe2878e2b95a3aeef7dcec8816f458740ed6b9f",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-392DE4A1A6AA",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_1826.png",
+      "relative_path": "assets/source-panels/ue_1826.png",
+      "size_bytes": 2318909,
+      "sha256": "392de4a1a6aab1efcd5bd2b63fef46302c3d5fced34e2d1a60698bcc2b417658",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-EF40851383CD",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_2120.png",
+      "relative_path": "assets/source-panels/ue_2120.png",
+      "size_bytes": 8874820,
+      "sha256": "ef40851383cdf0b260f23614c5f69b03606991679c1f26dce44b84f5fcbc6e6a",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-DB0C89B77435",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_2121.png",
+      "relative_path": "assets/source-panels/ue_2121.png",
+      "size_bytes": 2619364,
+      "sha256": "db0c89b77435b555293321b4f030fe9274f5511bf8f98565f264836c2538e4ee",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-68C9E70870D1",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_2738.png",
+      "relative_path": "assets/source-panels/ue_2738.png",
+      "size_bytes": 10957175,
+      "sha256": "68c9e70870d14629a5af8d1afe3929cb4d7d8e41cb546e0cde8830801c0c0031",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-2A477DAF5E99",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_2800.png",
+      "relative_path": "assets/source-panels/ue_2800.png",
+      "size_bytes": 2194968,
+      "sha256": "2a477daf5e990d191611a52ca8b20acb34ec387557570cba17ae4800f8e6711c",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-13C3E02D2962",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_2817.png",
+      "relative_path": "assets/source-panels/ue_2817.png",
+      "size_bytes": 10276580,
+      "sha256": "13c3e02d2962cf139e3ad4c0a6de14548a36283142bd706c9c4f136f10c5c396",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-FA36CDDEF415",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_3000.png",
+      "relative_path": "assets/source-panels/ue_3000.png",
+      "size_bytes": 2365044,
+      "sha256": "fa36cddef41516f0953d5bae455b73f0da243b36bdd5a26a0bed147a6da99820",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-A2D245FBD75A",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_3300.png",
+      "relative_path": "assets/source-panels/ue_3300.png",
+      "size_bytes": 2379773,
+      "sha256": "a2d245fbd75a367515b25a987c66673a593bbf5d3acaae7319b72dfd9aa28540",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-BC80E356E21A",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_3400.png",
+      "relative_path": "assets/source-panels/ue_3400.png",
+      "size_bytes": 2825707,
+      "sha256": "bc80e356e21ae15d4d11193e60bca264349508ae7bd020dddb210aa7d5db1635",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-9776DCD0A947",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_4700.png",
+      "relative_path": "assets/source-panels/ue_4700.png",
+      "size_bytes": 1984535,
+      "sha256": "9776dcd0a947e5d3b697226b609f2a37e478153fe4a4ce6468f1f26127b67627",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-527A86F08837",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_4701.png",
+      "relative_path": "assets/source-panels/ue_4701.png",
+      "size_bytes": 2176813,
+      "sha256": "527a86f08837211d11c5f32981dead1d64dc593f2b30d876cafa4b8e523be1d5",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-515387400B63",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_4702.png",
+      "relative_path": "assets/source-panels/ue_4702.png",
+      "size_bytes": 1895705,
+      "sha256": "515387400b63d96a8221578caf475708ccc2ac3cf3f96c19f064533ac9e3d7be",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-152713C3087F",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_4730.png",
+      "relative_path": "assets/source-panels/ue_4730.png",
+      "size_bytes": 2320267,
+      "sha256": "152713c3087fdcd2b29cc0fbe56852002d5498c97c13ab9deab83fb557861c94",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-538A021787FE",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_4797.png",
+      "relative_path": "assets/source-panels/ue_4797.png",
+      "size_bytes": 10506479,
+      "sha256": "538a021787feef1f4f11cb31a440ce3e7f8edae9e061965550e6943ed477de3d",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-195FA4F78437",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_4799.png",
+      "relative_path": "assets/source-panels/ue_4799.png",
+      "size_bytes": 9543962,
+      "sha256": "195fa4f78437a98f9af76ca4a1ba49d8039484eb2f0e4a029c8abfa7d3b55e65",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-710F061D889F",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_9000.png",
+      "relative_path": "assets/source-panels/ue_9000.png",
+      "size_bytes": 522502,
+      "sha256": "710f061d889fd7f475592915b2375c5beb68fcd4a71cf02abf51d7525d8f6373",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-C4DFACA6813C",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_9996.png",
+      "relative_path": "assets/source-panels/ue_9996.png",
+      "size_bytes": 8037202,
+      "sha256": "c4dfaca6813c0f35041d8ce9351f31c7bb2c5e0fc39d293d80753e4eea46f1e2",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-B0D1206B11C8",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_9997.png",
+      "relative_path": "assets/source-panels/ue_9997.png",
+      "size_bytes": 1303313,
+      "sha256": "b0d1206b11c85c8b740d301c63dd4e6686d3372d6b8ec0ccb5e46755d970a8d3",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-EACDAF908906",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_9998.png",
+      "relative_path": "assets/source-panels/ue_9998.png",
+      "size_bytes": 1288903,
+      "sha256": "eacdaf908906b30a4ded572ea07a3e077191167814a2f4ff3bbea210292b7fec",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-4962CB4360B6",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_9999.png",
+      "relative_path": "assets/source-panels/ue_9999.png",
+      "size_bytes": 8492071,
+      "sha256": "4962cb4360b6deace93adaf286403584c9f034e9427c6f6cf56f839c6be2c272",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-C57FA1794B83",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_agentic.png",
+      "relative_path": "assets/source-panels/ue_agentic.png",
+      "size_bytes": 9590199,
+      "sha256": "c57fa1794b831e7af26a23f732d67dbfc6770ddb219a0fbe049ef5933814e8e9",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-E0F4C0C2B7DD",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_base1.png",
+      "relative_path": "assets/source-panels/ue_base1.png",
+      "size_bytes": 5177048,
+      "sha256": "e0f4c0c2b7dda6645b181b2e31ecaf768ace87c19f84b320329408136bc6b543",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-42F96F8ADD59",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_base10.png",
+      "relative_path": "assets/source-panels/ue_base10.png",
+      "size_bytes": 9414099,
+      "sha256": "42f96f8add59d4391306d04aff785ea89d37d7266507da83345a643f3addfa17",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-08FD27A3F1C3",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_base11.png",
+      "relative_path": "assets/source-panels/ue_base11.png",
+      "size_bytes": 9546650,
+      "sha256": "08fd27a3f1c3cb880ee95c18dc482505fa328e323b94076042f5a8a98c1eb515",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-919943D6F361",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_base3.png",
+      "relative_path": "assets/source-panels/ue_base3.png",
+      "size_bytes": 2181120,
+      "sha256": "919943d6f3610d2179497d31174617d45f0dee45f9cf8a42248a21aa4666504f",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-609A89720740",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_base4.png",
+      "relative_path": "assets/source-panels/ue_base4.png",
+      "size_bytes": 2384168,
+      "sha256": "609a89720740e7db0d10bfba88a9018362e7ab9cad9f44476d8c64c37510e607",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-DC3C84DEC309",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_base5.png",
+      "relative_path": "assets/source-panels/ue_base5.png",
+      "size_bytes": 10803585,
+      "sha256": "dc3c84dec309ac48a8cd4bc82ca7c7fb3d36e9eb61a0dfa9d9e35b9a217a30af",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-D5A67A720DE6",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_base6.png",
+      "relative_path": "assets/source-panels/ue_base6.png",
+      "size_bytes": 2708911,
+      "sha256": "d5a67a720de6dd52fb7616357ad396508866f3ae4466d7aa40cd4a17e942f344",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-A76BAA6A12A8",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_base7.png",
+      "relative_path": "assets/source-panels/ue_base7.png",
+      "size_bytes": 9640140,
+      "sha256": "a76baa6a12a85c4007e20b3689444510b4e22a56c9bf4b8926d0229b9a0e16b2",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-1310586DE44D",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_base8.png",
+      "relative_path": "assets/source-panels/ue_base8.png",
+      "size_bytes": 2927177,
+      "sha256": "1310586de44dcc92e195a16664b35ab5264ed03e6564430556ab8d57d5d92a72",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-41905B04DE44",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_base9.png",
+      "relative_path": "assets/source-panels/ue_base9.png",
+      "size_bytes": 2415804,
+      "sha256": "41905b04de444e03e3fd05e684e7dc8620596489a624ab3070fa4f39f35ff252",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-158F5FFBD412",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_first_inhabitant.png",
+      "relative_path": "assets/source-panels/ue_first_inhabitant.png",
+      "size_bytes": 2223360,
+      "sha256": "158f5ffbd412aa45228c01fbb56a8054700853da9a6df3aebaaf04642a625931",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-FCA07B13829B",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_first_inhabitant_variant.png",
+      "relative_path": "assets/source-panels/ue_first_inhabitant_variant.png",
+      "size_bytes": 1619296,
+      "sha256": "fca07b13829bb2ea26e2a2692c91fa63bede770007ad2e603313dc0b9b350c17",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-E9B4B6C0D4AD",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_first_inhabitant_variant2.png",
+      "relative_path": "assets/source-panels/ue_first_inhabitant_variant2.png",
+      "size_bytes": 1585342,
+      "sha256": "e9b4b6c0d4ad2e15ba7c02e723f192c3ec0a61b18f598f459274e99c4b2dca9e",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-A8C14D1EBF23",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_first_inhabitant_variant3.png",
+      "relative_path": "assets/source-panels/ue_first_inhabitant_variant3.png",
+      "size_bytes": 9068955,
+      "sha256": "a8c14d1ebf23412c6be1be5d065174e1aa0f3d35036bab1ddd131d6503f21e03",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-C50BF6264742",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_new_base.png",
+      "relative_path": "assets/source-panels/ue_new_base.png",
+      "size_bytes": 717912,
+      "sha256": "c50bf6264742114663ddcb9eb3f6eaa2288f0144648335aaa9fd3d99b1cab471",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-F6ABBEDB04BB",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_new_base4.png",
+      "relative_path": "assets/source-panels/ue_new_base4.png",
+      "size_bytes": 2434974,
+      "sha256": "f6abbedb04bbaa2ccad47afa1b8d71877f04db4dd911d6217e183bfd7b6e3a61",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-01825335CF7B",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "ue_workshop.png",
+      "relative_path": "assets/source-panels/ue_workshop.png",
+      "size_bytes": 8693337,
+      "sha256": "01825335cf7b0eeb8de6a0573be49c648becc70aaed103550ff043e353df58bd",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-36923F772433",
+      "bucket": "source_panel",
+      "entity_prefix": "ue",
+      "filename": "uncle_entity_whole_new_world.png",
+      "relative_path": "assets/source-panels/uncle_entity_whole_new_world.png",
+      "size_bytes": 2046083,
+      "sha256": "36923f772433e347cbe1c105c638cb465cf29a2e3d0f8a4820248afec0a47fc7",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-0B5790CB2543",
+      "bucket": "source_page",
+      "entity_prefix": "unassigned",
+      "filename": "Hijacking_the_Page.jpg",
+      "relative_path": "assets/source-pages/Hijacking_the_Page.jpg",
+      "size_bytes": 260089,
+      "sha256": "0b5790cb25431d5183670ce280244152d56807ffce55eea54fab4de0fc7bd1df",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-CAA784802C7C",
+      "bucket": "source_page",
+      "entity_prefix": "unassigned",
+      "filename": "Hijacking_the_Page.pdf",
+      "relative_path": "assets/source-pages/Hijacking_the_Page.pdf",
+      "size_bytes": 6140706,
+      "sha256": "caa784802c7cf0f27f1798bcd7efec98ab3d819de32046494659d2896a0fee6e",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-056AE9AC9E1D",
+      "bucket": "source_page",
+      "entity_prefix": "unassigned",
+      "filename": "Hijacking_the_Page.zip",
+      "relative_path": "assets/source-pages/Hijacking_the_Page.zip",
+      "size_bytes": 259141,
+      "sha256": "056ae9ac9e1d24189f05b5eb78b4df4b1bf320f9a0b2c30d6f761b5e256862dd",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-12129D4621F3",
+      "bucket": "source_page",
+      "entity_prefix": "ue",
+      "filename": "ue_12152026.jpeg",
+      "relative_path": "assets/source-pages/ue_12152026.jpeg",
+      "size_bytes": 3649873,
+      "sha256": "12129d4621f3e9295213d2ac6a9c3cafac60bb18060b0e252f8a09a223ef8e01",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-6B12F8F22CA2",
+      "bucket": "incoming_queue",
+      "entity_prefix": "ue",
+      "filename": "ue_sage_welcome_jg_prime.png",
+      "relative_path": "incoming/ue_sage_welcome_jg_prime.png",
+      "size_bytes": 9534354,
+      "sha256": "6b12f8f22ca2118403b57c5ab9942bb9a7371c7414c1f31d555f73f412c85987",
+      "exif_stripped": false
+    },
+    {
+      "id": "ATLAS-155C925C1A3B",
+      "bucket": "incoming_queue",
+      "entity_prefix": "ue",
+      "filename": "ue_sage_welcome_jg_prime_variant.png",
+      "relative_path": "incoming/ue_sage_welcome_jg_prime_variant.png",
+      "size_bytes": 2540810,
+      "sha256": "155c925c1a3b58c93f35618cdaa1880fbfcaed7df64bc13487c1870ad15ecf4a",
+      "exif_stripped": false
+    }
+  ]
+}

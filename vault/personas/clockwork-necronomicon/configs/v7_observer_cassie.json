@@ -1,0 +1,14 @@
+{
+  "traveler_name": "Christine Marie O'Neal, MSTAT (Cassie / The Actuarian)",
+  "file_prefix": "cd",
+  "nodes": {
+    "1": {
+      "tag": "v7_observer",
+      "desc": "[OBSERVER] Yellow Trench Coat, Forearm Uplink & Private Ledger"
+    },
+    "2": {
+      "tag": "v8_sorcerer",
+      "desc": "[SORCERER] Structural Sorcerer & Exposure Geometry Auditor"
+    }
+  }
+}

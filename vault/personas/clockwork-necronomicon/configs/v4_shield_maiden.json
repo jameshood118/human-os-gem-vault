@@ -1,0 +1,18 @@
+{
+  "traveler_name": "Ann Marie Hood (Em / The Shield Maiden)",
+  "file_prefix": "em",
+  "nodes": {
+    "1": {
+      "tag": "v4_shield",
+      "desc": "[SHIELD] Household Firewall & System Gyroscope"
+    },
+    "2": {
+      "tag": "storm_navigator",
+      "desc": "[NAVIGATOR] Calm Equilibrium Under Load"
+    },
+    "3": {
+      "tag": "green_dragon",
+      "desc": "[ALCHEMIST] Green Dragon Grimoire & Locked Tarot"
+    }
+  }
+}
