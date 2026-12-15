@@ -17,6 +17,8 @@
       <question order="2">What will I do today?</question>
       <question order="3">Any blockers?</question>
     </check_in_ritual>
+    <branch_gate_rule status="ENFORCED">Before starting any feature slice: run git fetch --all --prune, audit git status -s -uall, git branch -vv, git stash list, and open PRs, and branch cleanly from up-to-date origin/main.</branch_gate_rule>
+    <feature_exit_pr_rule status="ENFORCED">GitHub Flow + Atomic Vertical Slicing: limit each branch to one feature, run scripts/precheck.sh, commit and push to origin, and emit a GitHub/Azure DevOps Markdown PR description before switching repositories.</feature_exit_pr_rule>
   </saiph_mode_governance>
 
   <tech_stack>
@@ -75,5 +77,8 @@
   <delta_log>
     <rule id="APPEND_ONLY">Never delete, overwrite, or truncate prior entries. Append new &lt;entry&gt; tags chronologically at the bottom of &lt;delta_log&gt;.</rule>
     <entry commit="e847148" date="2026-12-12" task="Committed and pushed 42 Clockwork Necronomicon source panels, passed TSC/ESLint/Prettier precheck, and initialized TJAP-aligned context.xml." />
+    <entry date="2026-12-15" task="Upgraded atlas_engine.py with Matter Reclamation Station, TARDIS Closet, and V4-V9 cartridges; excluded binary media under vault/personas/clockwork-necronomicon/assets/ from GitHub via .gitignore while preserving folder .gitkeep anchors for future Google Photos sync." />
+    <entry date="2026-12-15" task="Enforced GIT_BRANCH_GATE pre-feature reconciliation rule in context.xml and ran full-repository branch, stash, and PR sync audit." />
+    <entry date="2026-12-15" task="Enforced FEATURE_EXIT_PR_GATE (GitHub Flow + vertical slicing + PR Markdown handoff), passed scripts/precheck.sh, and pushed feat/add-updates to origin." />
   </delta_log>
 </project_context_override>

@@ -1,0 +1,14 @@
+{
+  "traveler_name": "Rita (The Sentinel / Quantum Observer)",
+  "file_prefix": "rita",
+  "nodes": {
+    "1": {
+      "tag": "v5_sentinel",
+      "desc": "[SENTINEL] Tactical Stealth Tuxedo Perimeter Guard"
+    },
+    "2": {
+      "tag": "hardware_listening",
+      "desc": "[BAROMETER] Somatic Calm & Acoustic Calibration"
+    }
+  }
+}

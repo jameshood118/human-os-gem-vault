@@ -54,3 +54,7 @@ supabase/.branches/
 supabase/.storage/
 # Docker Desktop junk
 .docker/
+vault/personas/clockwork-necronomicon/reclamation/raw/
+vault/personas/clockwork-necronomicon/assets/**
+!vault/personas/clockwork-necronomicon/assets/**/
+!vault/personas/clockwork-necronomicon/assets/**/.gitkeep

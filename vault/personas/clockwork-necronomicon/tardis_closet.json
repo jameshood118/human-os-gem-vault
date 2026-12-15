@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "protocol": "Homer_Gaines_Deidentified_Prop_Reclamation",
+  "compartments": [
+    "analog_wasteland",
+    "90s_tech_scavenger",
+    "hedge_witch_sanctuary",
+    "cosmic_root_study",
+    "street_recon",
+    "doctors_pockets"
+  ],
+  "props": []
+}
