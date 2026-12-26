@@ -58,3 +58,6 @@ vault/personas/clockwork-necronomicon/reclamation/raw/
 vault/personas/clockwork-necronomicon/assets/**
 !vault/personas/clockwork-necronomicon/assets/**/
 !vault/personas/clockwork-necronomicon/assets/**/.gitkeep
+
+# Local-only Atlas Engine intake (panels never pushed to GitHub)
+vault/personas/clockwork-necronomicon/incoming/
